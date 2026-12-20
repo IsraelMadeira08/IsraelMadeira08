@@ -53,7 +53,7 @@ Acredito que a tecnologia vai além do código: envolve lógica, criatividade, r
 
 ## 📫 Vamos nos conectar?
 
-- 💼 LinkedIn: [Adicione seu LinkedIn]([https://www.linkedin.com/](https://www.linkedin.com/in/israel-madeira-silva-5818bb409/))
-- 📧 E-mail: [Adicione seu e-mail](israelmadeira08@gmail.com)
+- 💼 LinkedIn:(https://www.linkedin.com/in/israel-madeira-silva-5818bb409/)
+- 📧 E-mail:(israelmadeira08@gmail.com)
 
-*"A tecnologia transforma o mundo quando é acompanhada de conhecimento, pensamento crítico e propósito."*
+
